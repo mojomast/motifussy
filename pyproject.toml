@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "motifussy"
+version = "0.1.0"
+description = "Laban Movement Analysis for home choreography phrase practice"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Motif Tournament Build"}]
+license = {text = "MIT"}
+keywords = ["dance", "choreography", "laban", "movement", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Topic :: Artistic Software",
+]
+
+[project.scripts]
+motif = "motif.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
